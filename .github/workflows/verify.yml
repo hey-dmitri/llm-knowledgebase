@@ -1,0 +1,20 @@
+name: Verify skill package
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate skill metadata
+        run: python3 scripts/validate_skill.py
+      - name: Verify packaged skill
+        run: ./scripts/verify-package.sh
