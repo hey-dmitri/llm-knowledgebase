@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Knowledge Base"
+  short_description: "Build a persistent local knowledge wiki"
+  default_prompt: "Use $llm-knowledge-base to set up a local knowledge base for my sources."
